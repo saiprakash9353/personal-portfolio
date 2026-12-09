@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#22FF88" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#22FF88" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0A0D12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="420" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11161F"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="120" y1="70" x2="300" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22FF88" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#22FF88" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="460" rx="28" fill="url(#cardBg)"/>
+  <rect width="420" height="460" rx="28" fill="url(#glow)"/>
+  <g opacity="0.14" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 92H420M0 184H420M0 276H420M0 368H420"/>
+    <path d="M84 0V460M168 0V460M252 0V460M336 0V460"/>
+  </g>
+  <circle cx="210" cy="176" r="96" stroke="url(#ring)" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="210" cy="176" r="82" fill="#0D1219" stroke="#22FF88" stroke-opacity="0.32" stroke-width="1.5"/>
+  <circle cx="210" cy="152" r="28" fill="#182230" stroke="#22FF88" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M158 228C164 198 184 186 210 186C236 186 256 198 262 228" fill="#182230" stroke="#22FF88" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="110" y="308" width="200" height="38" rx="19" fill="#0F1722" stroke="#22FF88" stroke-opacity="0.35"/>
+  <text x="210" y="332" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2">PROFILE PHOTO</text>
+  <text x="210" y="378" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Replace in public/images/</text>
+</svg>

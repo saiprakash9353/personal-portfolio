@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D12"/>
+      <stop offset="100%" stop-color="#05070A"/>
+    </linearGradient>
+    <radialGradient id="spot3" cx="55%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#22FF88" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22FF88" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg3)"/>
+  <rect width="800" height="480" fill="url(#spot3)"/>
+  <rect x="44" y="36" width="712" height="408" rx="18" fill="#0D1219" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Top Command Bar -->
+  <rect x="74" y="64" width="652" height="44" rx="10" fill="#121A24" stroke="#22FF88" stroke-opacity="0.32"/>
+  <circle cx="98" cy="86" r="8" fill="#22FF88" fill-opacity="0.22" stroke="#22FF88"/>
+  <rect x="118" y="80" width="210" height="12" rx="6" fill="#CBD5E1" fill-opacity="0.7"/>
+  <rect x="614" y="74" width="96" height="24" rx="6" fill="#22FF88"/>
+  <!-- Workflow Cards -->
+  <rect x="74" y="128" width="204" height="114" rx="12" fill="#121A24" stroke="#1E293B"/>
+  <rect x="92" y="148" width="72" height="10" rx="5" fill="#64748B"/>
+  <rect x="92" y="172" width="112" height="20" rx="6" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="92" y="206" width="150" height="8" rx="4" fill="#22FF88" fill-opacity="0.5"/>
+  <rect x="298" y="128" width="204" height="114" rx="12" fill="#121A24" stroke="#1E293B"/>
+  <rect x="316" y="148" width="82" height="10" rx="5" fill="#64748B"/>
+  <rect x="316" y="172" width="96" height="20" rx="6" fill="#22FF88"/>
+  <rect x="316" y="206" width="142" height="8" rx="4" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="522" y="128" width="204" height="114" rx="12" fill="#121A24" stroke="#22FF88" stroke-opacity="0.35"/>
+  <rect x="540" y="148" width="76" height="10" rx="5" fill="#64748B"/>
+  <rect x="540" y="172" width="128" height="20" rx="6" fill="#F8FAFC" fill-opacity="0.9"/>
+  <rect x="540" y="206" width="136" height="8" rx="4" fill="#22FF88" fill-opacity="0.5"/>
+  <!-- Bottom Productivity Timeline -->
+  <rect x="74" y="262" width="428" height="154" rx="12" fill="#121A24" stroke="#1E293B"/>
+  <path d="M98 378L158 342L218 358L286 308L354 324L426 286L478 296" stroke="#22FF88" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="286" cy="308" r="5" fill="#22FF88"/>
+  <circle cx="426" cy="286" r="5" fill="#22FF88"/>
+  <rect x="522" y="262" width="204" height="154" rx="12" fill="#121A24" stroke="#1E293B"/>
+  <rect x="540" y="284" width="168" height="24" rx="6" fill="#172230"/>
+  <rect x="540" y="320" width="168" height="24" rx="6" fill="#22FF88" fill-opacity="0.14" stroke="#22FF88" stroke-opacity="0.4"/>
+  <rect x="540" y="356" width="168" height="24" rx="6" fill="#172230"/>
+</svg>
